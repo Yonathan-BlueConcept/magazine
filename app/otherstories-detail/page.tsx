@@ -4,6 +4,9 @@ import AntiquityBottomNavbar from "../components/bottom_nav_bar";
 import NavBar from "../components/nav_bar";
 import { useRouter } from "next/navigation";
 
+import Link from "next/link";
+import { mockStoryData } from "../fullstory/data";
+
 interface Biography {
     id: string;
     name: string;
@@ -113,31 +116,33 @@ export default function BiographyList() {
 
                         {/* Biography Cards */}
                         <div className="flex flex-col gap-5">
-                            {biographies.map((bio) => (
-                                <div
-                                    key={bio.id}
-                                    className="group cursor-pointer"
-                                >
-                                    {/* Image */}
-                                    <div className="w-full aspect-[4/3] rounded-2xl overflow-hidden mb-3 shadow-sm">
-                                        <img
-                                            src={bio.imageUrl}
-                                            alt={bio.name}
-                                            className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
-                                        />
-                                    </div>
+                            {mockStoryData.map((story: any) => (
+                                <Link href={`/fullstory/${story.id}`}>
+                                    <div
+                                        key={story.id}
+                                        className="group cursor-pointer"
+                                    >
+                                        {/* Image */}
+                                        <div className="w-full aspect-[4/3] rounded-2xl overflow-hidden mb-3 shadow-sm">
+                                            <img
+                                                src={story.imageUrl}
+                                                alt={story.title}
+                                                className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                                            />
+                                        </div>
 
-                                    {/* Info */}
-                                    <h2 className="text-[15px] font-semibold text-gray-900 leading-tight">
-                                        {bio.name}
-                                    </h2>
-                                    <p className="text-[12px] text-gray-500 mt-0.5">
-                                        {bio.role}
-                                    </p>
-                                    <p className="text-[11px] text-gray-400 mt-0.5">
-                                        {bio.locationAndYears}
-                                    </p>
-                                </div>
+                                        {/* Info */}
+                                        <h2 className="text-[15px] font-semibold text-gray-900 leading-tight">
+                                            {story.title}
+                                        </h2>
+                                        {/* <p className="text-[12px] text-gray-500 mt-0.5">
+                                        {story.role}
+                                    </p> */}
+                                        <p className="text-[11px] text-gray-400 mt-0.5">
+                                            {story.date}
+                                        </p>
+                                    </div>
+                                </Link>
                             ))}
                         </div>
                     </div>

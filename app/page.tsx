@@ -5,6 +5,8 @@ import AntiquityBottomNavbar from "./components/bottom_nav_bar";
 import NavBar from "./components/nav_bar";
 import { useRouter } from 'next/navigation';
 import Link from "next/link";
+import { mockStoryData } from "./fullstory/data";
+import BrokenSentence from "./components/broken_sentence";
 
 /**
  * AntiquityHome – Non-overlapping Editorial Layout
@@ -13,8 +15,13 @@ import Link from "next/link";
 const AntiquityHome: React.FC = () => {
     const router = useRouter();
     // Custom Unsplash Black & White Photo URL provided
-    const statueImageUrl =
-        "https://images.unsplash.com/photo-1653858381366-7d1ec0b6b2d0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YmxhY2slMjBhbmQlMjB3aGl0ZSUyMHBob3RvfGVufDB8fDB8fHww";
+
+    const mainStory = mockStoryData[0];
+
+    const { imageUrl, caption, id, title } = mainStory;
+    const statueImageUrl = imageUrl;
+
+
 
     return (
         <div>
@@ -39,20 +46,16 @@ const AntiquityHome: React.FC = () => {
                                 {/* Left Column: Heading + Buttons Stacked Clearly */}
                                 <div className="col-span-12 lg:col-span-7 flex flex-col items-start z-20">
                                     <h1 className="text-6xl lg:text-7xl xl:text-8xl leading-[0.9] font-black tracking-tighter uppercase text-black select-none">
-                                        THE
-                                        <br />
-                                        SCENT OF
-                                        <br />
-                                        ANTIQUITY
-                                        <br />
-                                        REBORN
+                                        <BrokenSentence sentence={title} />
                                     </h1>
 
                                     {/* Glassmorphic Buttons */}
                                     <div className="mt-8 flex items-center gap-4 flex-wrap z-30">
-                                        <button className="px-8 py-4 rounded-full bg-white/40 backdrop-blur-xl border border-white/80 text-black font-semibold text-sm tracking-wide shadow-lg hover:bg-white/60 hover:border-white transition-all duration-300 hover:scale-[1.02] active:scale-95">
+                                        <Link
+                                            href={`/fullstory/${id}`}
+                                            className="px-8 py-4 rounded-full bg-white/40 backdrop-blur-xl border border-white/80 text-black font-semibold text-sm tracking-wide shadow-lg hover:bg-white/60 hover:border-white transition-all duration-300 hover:scale-[1.02] active:scale-95">
                                             Read Full Story
-                                        </button>
+                                        </Link>
                                         <button className="px-8 py-4 rounded-full bg-black/10 backdrop-blur-md border border-black/15 text-black font-semibold text-sm tracking-wide shadow-sm hover:bg-black/20 hover:border-black/25 transition-all duration-300 hover:scale-[1.02] active:scale-95">
                                             Other Stories
                                         </button>
@@ -88,15 +91,7 @@ const AntiquityHome: React.FC = () => {
                     {/* Mobile Hero Content */}
                     <main className="px-6 py-6 flex-1 flex flex-col justify-center items-start gap-5">
                         {/* Primary Text */}
-                        <h1 className="text-[44px] leading-[0.92] font-black tracking-tighter uppercase text-black select-none">
-                            THE
-                            <br />
-                            SCENT OF
-                            <br />
-                            ANTIQUITY
-                            <br />
-                            REBORN
-                        </h1>
+                        <BrokenSentence sentence={title} />
 
                         {/* Mobile Image Container */}
                         <div className="w-full h-[240px] rounded-2xl overflow-hidden shadow-xl border-2 border-white/40 shrink-0">
@@ -110,17 +105,15 @@ const AntiquityHome: React.FC = () => {
                         {/* STORY DESCRIPTION CARD (Between Image and Buttons) */}
                         <div className="w-full p-4 rounded-2xl bg-white/30 backdrop-blur-xl border border-white/60 shadow-sm flex flex-col gap-2">
                             <p className="font-serif italic text-sm leading-snug text-black/90 font-medium">
-                                “In the quiet stillness of carved stone lies an eternal fragrance—where forgotten centuries breathe back into the modern world.”
+                                “{caption}”
                             </p>
-                            <p className="text-[11px] font-sans text-black/70 leading-relaxed font-normal">
-                                Uncover the rediscovery of ancient botanical essences preserved through millennia of craftsmanship and art.
-                            </p>
+
                         </div>
 
                         {/* Mobile Glassmorphic Action Buttons Below Story Text */}
                         <div className="flex flex-col gap-2.5 w-full">
                             <Link
-                                href="/fullstory"
+                                href={`/fullstory/${id}`}
                                 className="w-full py-3.5 rounded-full bg-white/50 backdrop-blur-xl border border-white/80 text-black font-semibold text-xs tracking-wide shadow-md text-center active:scale-98"
                             >
                                 Read Full Story
