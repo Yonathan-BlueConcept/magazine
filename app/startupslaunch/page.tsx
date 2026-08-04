@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import AntiquityBottomNavbar from "../components/bottom_nav_bar";
 import NavBar from "../components/nav_bar";
+import { useRouter } from "next/navigation";
 
 
 // Interface for story items
@@ -60,6 +61,7 @@ const TravelArticleCard = () => {
     ];
 
     const [selectedStory, setSelectedStory] = useState<Story | null>(null);
+    const router = useRouter();
 
     return (
         <div>
@@ -311,7 +313,11 @@ const TravelArticleCard = () => {
             </div>
 
             <AntiquityBottomNavbar
-                onNavigate={(page: any) => console.log(`Navigated to: ${page}`)}
+                onNavigate={(page) => {
+                    // Prevent double slashes when page is already '/'
+                    const targetPath = page.startsWith('/') ? page : `/${page}`;
+                    router.push(targetPath);
+                }}
             />
         </div>
     );

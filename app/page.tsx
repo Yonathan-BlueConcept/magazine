@@ -3,12 +3,15 @@
 import React from "react";
 import AntiquityBottomNavbar from "./components/bottom_nav_bar";
 import NavBar from "./components/nav_bar";
+import { useRouter } from 'next/navigation';
+import Link from "next/link";
 
 /**
  * AntiquityHome – Non-overlapping Editorial Layout
  * Clean separation between content/buttons and visual elements for optimal accessibility.
  */
 const AntiquityHome: React.FC = () => {
+    const router = useRouter();
     // Custom Unsplash Black & White Photo URL provided
     const statueImageUrl =
         "https://images.unsplash.com/photo-1653858381366-7d1ec0b6b2d0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YmxhY2slMjBhbmQlMjB3aGl0ZSUyMHBob3RvfGVufDB8fDB8fHww";
@@ -116,12 +119,16 @@ const AntiquityHome: React.FC = () => {
 
                         {/* Mobile Glassmorphic Action Buttons Below Story Text */}
                         <div className="flex flex-col gap-2.5 w-full">
-                            <button className="w-full py-3.5 rounded-full bg-white/50 backdrop-blur-xl border border-white/80 text-black font-semibold text-xs tracking-wide shadow-md text-center active:scale-98">
+                            <Link
+                                href="/fullstory"
+                                className="w-full py-3.5 rounded-full bg-white/50 backdrop-blur-xl border border-white/80 text-black font-semibold text-xs tracking-wide shadow-md text-center active:scale-98"
+                            >
                                 Read Full Story
-                            </button>
-                            <button className="w-full py-3.5 rounded-full bg-black/10 backdrop-blur-md border border-black/15 text-black font-semibold text-xs tracking-wide shadow-sm text-center active:scale-98">
+                            </Link>
+
+                            <Link href="/otherstories-detail" className="w-full py-3.5 rounded-full bg-black/10 backdrop-blur-md border border-black/15 text-black font-semibold text-xs tracking-wide shadow-sm text-center active:scale-98">
                                 Other Stories
-                            </button>
+                            </Link>
                         </div>
                     </main>
                 </div>
@@ -129,7 +136,11 @@ const AntiquityHome: React.FC = () => {
 
             </div>
             <AntiquityBottomNavbar
-                onNavigate={(page) => console.log(`Navigated to: ${page}`)}
+                onNavigate={(page) => {
+                    // Prevent double slashes when page is already '/'
+                    const targetPath = page.startsWith('/') ? page : `/${page}`;
+                    router.push(targetPath);
+                }}
             />
         </div>
     );

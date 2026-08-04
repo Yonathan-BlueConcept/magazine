@@ -2,6 +2,7 @@
 import React from "react";
 import AntiquityBottomNavbar from "../components/bottom_nav_bar";
 import NavBar from "../components/nav_bar";
+import { useRouter } from "next/navigation";
 
 interface Biography {
     id: string;
@@ -18,7 +19,7 @@ const biographies: Biography[] = [
         role: "Artist, sculptor, architect and inventor",
         locationAndYears: "Republic of Florence  1452 – 1519",
         imageUrl:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Francesco_Melzi_-_Portrait_of_Leonardo_-_WGA14795.jpg/440px-Francesco_Melzi_-_Portrait_of_Leonardo_-_WGA14795.jpg",
+            "https://images.unsplash.com/photo-1496670013738-4f730477bfdb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGJsYWNrJTIwYW5kJTIwd2hpdGV8ZW58MHx8MHx8fDA%3D",
     },
     {
         id: "2",
@@ -26,7 +27,7 @@ const biographies: Biography[] = [
         role: "Painter",
         locationAndYears: "Zundert, Netherlands  1853 – 1890",
         imageUrl:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg/440px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+            "https://images.unsplash.com/photo-1464423163665-75e82891f301?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGJsYWNrJTIwYW5kJTIwd2hpdGV8ZW58MHx8MHx8fDA%3D",
     },
     {
         id: "3",
@@ -34,7 +35,7 @@ const biographies: Biography[] = [
         role: "Artist, director and producer",
         locationAndYears: "Pittsburgh, Pennsylvania, U.S.  1928 – 1987",
         imageUrl:
-            "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Andy_Warhol_by_Jack_Mitchell.jpg/440px-Andy_Warhol_by_Jack_Mitchell.jpg",
+            "https://media.istockphoto.com/id/597713483/photo/female-sculptures-at-cemetery.webp?a=1&b=1&s=612x612&w=0&k=20&c=1MDppZDs8ZA13E8gfiiKYo1QxKvzhBcLt1vczreQIwo=",
     },
 ];
 
@@ -49,7 +50,10 @@ const categories = [
     "Athletes",
 ];
 
+
+
 export default function BiographyList() {
+    const router = useRouter();
     return (
         <div className="bg-[#f5f5f7] ">
 
@@ -138,9 +142,14 @@ export default function BiographyList() {
                         </div>
                     </div>
                 </div>
+
                 <AntiquityBottomNavbar
-                    onNavigate={(page) => console.log(`Navigated to: ${page}`)}
-                />
+                    onNavigate={(page) => {
+                        // Prevent double slashes when page is already '/'
+                        const targetPath = page.startsWith('/') ? page : `/${page}`;
+                        router.push(targetPath);
+                    }} />
+
             </div>
         </div>
     );

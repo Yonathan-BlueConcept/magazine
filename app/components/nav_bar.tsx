@@ -1,3 +1,6 @@
+"use client"
+
+import Link from "next/link";
 import React, { useState, useEffect, useCallback } from "react";
 import { createPortal } from "react-dom";
 
@@ -32,6 +35,21 @@ export default function NavBar() {
         e.stopPropagation();
         setIsSearchOpen(true);
     }, []);
+
+    function linkNavigator(link: string) {
+        // "Startups", "Home", "Stories"
+        if (link === "Home") {
+            return "/"
+        }
+        else if (link === "Startups") {
+            return "/startupslaunch"
+        }
+        else {
+            return "/otherstories-detail"
+        }
+
+    }
+
 
     // ===== GLASSMORPHIC SEARCH MODAL =====
     const searchModal = isSearchOpen && (
@@ -128,8 +146,8 @@ export default function NavBar() {
 
                 <div className="flex flex-col gap-3">
                     {["Startups", "Home", "Stories"].map((item) => (
-                        <button
-                            type="button"
+                        <Link
+                            href={linkNavigator(item)}
                             key={item}
                             onClick={() => {
                                 console.log("Navigating to:", item);
@@ -138,7 +156,7 @@ export default function NavBar() {
                             className="w-full h-12 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-medium text-sm tracking-wide transition-all active:scale-[0.98] flex items-center justify-center cursor-pointer shadow-sm"
                         >
                             {item}
-                        </button>
+                        </Link>
                     ))}
                 </div>
             </div>
@@ -192,12 +210,12 @@ export default function NavBar() {
                     </span>
                 </button>
 
-                {/* Avatar */}
+                {/* Avatar
                 <div className="w-10 h-10 rounded-full overflow-hidden border-2 border-white/80 shadow-md shrink-0">
                     <div className="w-full h-full bg-gradient-to-br from-amber-200 to-rose-300 flex items-center justify-center text-[11px] font-bold text-white">
                         AM
                     </div>
-                </div>
+                </div> */}
             </header>
 
             {/* Render Modals dynamically into document.body */}
