@@ -102,7 +102,7 @@ export default function NavBar() {
                     />
                 </div>
 
-                <button
+                {/* <button
                     type="button"
                     onClick={() => {
                         console.log("Searching for:", searchQuery);
@@ -111,7 +111,7 @@ export default function NavBar() {
                     className="w-full h-12 rounded-2xl bg-white/90 hover:bg-white text-gray-950 font-semibold text-sm tracking-wide transition-all active:scale-[0.98] shadow-lg cursor-pointer"
                 >
                     Search
-                </button>
+                </button> */}
             </div>
         </div>
     );
@@ -188,7 +188,7 @@ export default function NavBar() {
                 </button>
 
                 {/* Search Bar Trigger */}
-                <button
+                {/* <button
                     type="button"
                     onClick={handleOpenSearch}
                     className="flex-1 h-10 rounded-full bg-white/40 backdrop-blur-md flex items-center px-3.5 gap-2 shadow-sm border border-white/50 text-left transition-transform active:scale-[0.99] cursor-pointer touch-manipulation"
@@ -208,7 +208,7 @@ export default function NavBar() {
                     <span className="text-xs font-medium text-gray-700 truncate pointer-events-none">
                         Find your...
                     </span>
-                </button>
+                </button> */}
 
                 {/* Avatar
                 <div className="w-10 h-10 rounded-full overflow-hidden border-2 border-white/80 shadow-md shrink-0">

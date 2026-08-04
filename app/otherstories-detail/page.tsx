@@ -42,15 +42,15 @@ const biographies: Biography[] = [
     },
 ];
 
-const categories = [
-    "All",
-    "Artists",
-    "Musicians",
-    "Writers",
-    "Architects",
-    "Politicians",
-    "Actors",
-    "Athletes",
+const categories: string[] = [
+    // "All",
+    // "Artists",
+    // "Musicians",
+    // "Writers",
+    // "Architects",
+    // "Politicians",
+    // "Actors",
+    // "Athletes",
 ];
 
 
@@ -89,7 +89,7 @@ export default function BiographyList() {
                         </div>
 
                         {/* Search icon at bottom */}
-                        <button className="mt-auto mb-4 text-gray-500">
+                        {/* <button className="mt-auto mb-4 text-gray-500">
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
                                 width="18"
@@ -104,14 +104,14 @@ export default function BiographyList() {
                                 <circle cx="11" cy="11" r="8" />
                                 <line x1="21" y1="21" x2="16.65" y2="16.65" />
                             </svg>
-                        </button>
+                        </button> */}
                     </div>
 
                     {/* Main Content */}
                     <div className="flex-1 flex flex-col pt-5 px-5 pb-6 overflow-y-auto">
                         {/* Header */}
                         <h1 className="text-[17px] font-semibold text-gray-900 mb-5">
-                            Biography in detail
+                            Stories For You
                         </h1>
 
                         {/* Biography Cards */}

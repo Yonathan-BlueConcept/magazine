@@ -14,6 +14,8 @@ export interface Story {
     location: string;
     date: string;
     img: string;
+    exploreMoreLink: string;
+    contactUsLink: string;
 }
 
 const TravelArticleCard = () => {
@@ -27,6 +29,8 @@ const TravelArticleCard = () => {
             location: "Berlin, Germany",
             date: "October 12, 2024",
             img: "https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=800&q=80",
+            exploreMoreLink: "https://gemini.google.com/",
+            contactUsLink: "https://gemini.google.com/"
         },
         {
             id: 2,
@@ -37,6 +41,8 @@ const TravelArticleCard = () => {
             location: "Reykjavík, Iceland",
             date: "January 8, 2025",
             img: "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80",
+            exploreMoreLink: "https://gemini.google.com/",
+            contactUsLink: "https://gemini.google.com/"
         },
         {
             id: 3,
@@ -47,6 +53,8 @@ const TravelArticleCard = () => {
             location: "Paris, France",
             date: "November 3, 2024",
             img: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+            exploreMoreLink: "https://gemini.google.com/",
+            contactUsLink: "https://gemini.google.com/"
         },
         {
             id: 4,
@@ -57,6 +65,8 @@ const TravelArticleCard = () => {
             location: "Akureyri, Iceland",
             date: "February 14, 2025",
             img: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80",
+            exploreMoreLink: "https://gemini.google.com/",
+            contactUsLink: "https://gemini.google.com/"
         },
     ];
 
@@ -103,10 +113,10 @@ const TravelArticleCard = () => {
                             <div>
                                 <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-wider text-rose-500/90 uppercase">
                                     <span className="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse" />
-                                    Featured Stories
+                                    Featured Startups
                                 </span>
                                 <h1 className="text-[1.35rem] font-bold text-gray-900 leading-snug mt-2 tracking-tight">
-                                    Romantic Encounters Around the World
+                                    Top Startups launched Recently
                                 </h1>
                             </div>
 
@@ -265,7 +275,10 @@ const TravelArticleCard = () => {
 
                                 {/* Action Toolbar */}
                                 <div className="flex items-center gap-3 pt-2">
-                                    <button
+                                    <a
+                                        href={selectedStory.exploreMoreLink}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                         className="
                       flex-1 py-3 rounded-2xl
                       bg-gradient-to-r from-rose-400 to-purple-500
@@ -276,11 +289,14 @@ const TravelArticleCard = () => {
                       transition-all duration-200
                     "
                                     >
-                                        Save Memory
-                                    </button>
-                                    <button
+                                        Explore More
+                                    </a>
+                                    <a
+                                        href={selectedStory.contactUsLink}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                         className="
-                      w-12 h-12 flex items-center justify-center
+                   p-2 h-12 flex items-center justify-center
                       rounded-2xl
                       bg-white/80 border border-white/60
                       text-gray-700
@@ -290,21 +306,8 @@ const TravelArticleCard = () => {
                     "
                                         aria-label="Share"
                                     >
-                                        <svg
-                                            xmlns="http://www.w3.org/2000/svg"
-                                            viewBox="0 0 24 24"
-                                            fill="none"
-                                            stroke="currentColor"
-                                            strokeWidth="2"
-                                            strokeLinecap="round"
-                                            strokeLinejoin="round"
-                                            className="w-5 h-5"
-                                        >
-                                            <path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8" />
-                                            <polyline points="16 6 12 2 8 6" />
-                                            <line x1="12" y1="2" x2="12" y2="15" />
-                                        </svg>
-                                    </button>
+                                        Contact Us
+                                    </a>
                                 </div>
                             </div>
                         </div>
