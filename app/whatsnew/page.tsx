@@ -282,11 +282,12 @@ const TravelArticleCard = () => {
                                         className="
                       flex-1 py-3 rounded-2xl
                       bg-gradient-to-r from-rose-400 to-purple-500
-                      text-white text-sm font-semibold
+                      text-white text-sm text-center font-semibold
                       shadow-lg shadow-purple-500/25
                       hover:shadow-purple-500/40
                       active:scale-[0.98]
                       transition-all duration-200
+                      
                     "
                                     >
                                         Explore More

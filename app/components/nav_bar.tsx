@@ -10,6 +10,8 @@ export default function NavBar() {
     const [searchQuery, setSearchQuery] = useState("");
     const [mounted, setMounted] = useState(false);
 
+    const pageRoutes = ["Home", "More Stories", "Whats new"]
+
     useEffect(() => {
         setMounted(true);
     }, []);
@@ -38,14 +40,15 @@ export default function NavBar() {
 
     function linkNavigator(link: string) {
         // "Startups", "Home", "Stories"
-        if (link === "Home") {
+        if (link === pageRoutes[0]) {
             return "/"
         }
-        else if (link === "Startups") {
-            return "/startupslaunch"
+        else if (link === pageRoutes[1]) {
+            return "/otherstories-detail"
         }
         else {
-            return "/otherstories-detail"
+            return "/whatsnew"
+
         }
 
     }
@@ -145,17 +148,17 @@ export default function NavBar() {
                 </h2>
 
                 <div className="flex flex-col gap-3">
-                    {["Startups", "Home", "Stories"].map((item) => (
+                    {pageRoutes.map((page) => (
                         <Link
-                            href={linkNavigator(item)}
-                            key={item}
+                            href={linkNavigator(page)}
+                            key={page}
                             onClick={() => {
-                                console.log("Navigating to:", item);
+                                console.log("Navigating to:", page);
                                 setIsMenuOpen(false);
                             }}
                             className="w-full h-12 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-medium text-sm tracking-wide transition-all active:scale-[0.98] flex items-center justify-center cursor-pointer shadow-sm"
                         >
-                            {item}
+                            {page}
                         </Link>
                     ))}
                 </div>

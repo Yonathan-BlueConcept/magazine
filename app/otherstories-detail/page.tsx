@@ -51,6 +51,25 @@ const categories: string[] = [
     // "Politicians",
     // "Actors",
     // "Athletes",
+    "💡", // The Lightbulb / Spark of an Idea
+    "📝", // Planning / Canvas / Blueprint
+    "☕", // Late-Night Coding / Hustle
+    "🤝", // Finding Co-founders / Early Team
+    "🛠️", // Building the MVP (Minimum Viable Product)
+    "🧪", // Beta Testing & User Feedback
+    "🚀",
+    "📉", // The Valley of Death / Early Struggles
+    "🔄", // The Pivot
+    "🌱", // Early Seed Traction / Validation
+    "📊", // Pitch Deck / Metrics Presentation
+    "💰", // Pitching Investors / Fundraising
+    "📈", // Product-Market Fit & Hockey-Stick Growth
+    "👥", // Scaling the Team / Hiring
+    "🔥", // High Burn Rate / Crisis Management
+    "🏆", // Major Milestone / Market Leader
+    "🦄", // Reaching Unicorn Valuation ($1B+)
+    "🔔", // IPO / Ringing the Bell
+    "🍾"
 ];
 
 
