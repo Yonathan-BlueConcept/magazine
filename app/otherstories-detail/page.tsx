@@ -68,7 +68,6 @@ const categories: string[] = [
     "🔥", // High Burn Rate / Crisis Management
     "🏆", // Major Milestone / Market Leader
     "🦄", // Reaching Unicorn Valuation ($1B+)
-    "🔔", // IPO / Ringing the Bell
     "🍾"
 ];
 
@@ -84,7 +83,7 @@ export default function BiographyList() {
             <div className="min-h-screen flex items-start justify-center p-0">
 
                 {/* Main Card */}
-                <div className="relative flex w-[340px] h-[640px] bg-white rounded-[28px] shadow-xl overflow-hidden">
+                <div className="relative flex w-[380px] h-[640px] bg-white rounded-[28px] shadow-xl overflow-hidden">
 
                     {/* Left Sidebar */}
                     <div className="w-12 flex flex-col items-center py-5 border-r border-gray-100">
@@ -96,7 +95,7 @@ export default function BiographyList() {
                             {categories.map((cat) => (
                                 <button
                                     key={cat}
-                                    className={` ${cat === "Artists"
+                                    className={`grayscale opacity-80 hover:opacity-100 transition-opacity ${cat === "Artists"
                                         ? "text-blue-600 font-semibold"
                                         : "text-gray-400 hover:text-gray-600"
                                         }`}
