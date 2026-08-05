@@ -10,7 +10,7 @@ export default function NavBar() {
     const [searchQuery, setSearchQuery] = useState("");
     const [mounted, setMounted] = useState(false);
 
-    const pageRoutes = ["Home", "More Stories", "Whats new"]
+    const pageRoutes = ["Home", "More Stories", "Whats new", "About"];
 
     useEffect(() => {
         setMounted(true);
@@ -39,39 +39,30 @@ export default function NavBar() {
     }, []);
 
     function linkNavigator(link: string) {
-        // "Startups", "Home", "Stories"
-        if (link === pageRoutes[0]) {
-            return "/"
-        }
-        else if (link === pageRoutes[1]) {
-            return "/otherstories-detail"
-        }
-        else {
-            return "/whatsnew"
-
-        }
-
+        if (link === pageRoutes[0]) return "/";
+        if (link === pageRoutes[1]) return "/otherstories-detail";
+        if (link === pageRoutes[2]) return "/whatsnew";
+        return "/about";
     }
-
 
     // ===== GLASSMORPHIC SEARCH MODAL =====
     const searchModal = isSearchOpen && (
-        <div
-            className="fixed inset-0 z-[999999] flex items-center justify-center p-4"
-            style={{ pointerEvents: "auto" }}
-        >
+        <div className="fixed inset-0 z-[999999] flex items-center justify-center p-4">
             {/* Dark Blurred Glass Backdrop */}
             <div
-                className="absolute inset-0 bg-slate-950/60 backdrop-blur-md transition-opacity"
+                className="fixed inset-0 bg-slate-950/60 backdrop-blur-md transition-opacity z-10"
                 onClick={() => setIsSearchOpen(false)}
             />
 
             {/* Glassmorphic Card Container */}
-            <div className="relative z-10 w-full max-w-md rounded-3xl bg-white/20 backdrop-blur-2xl border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] p-6 text-white">
+            <div className="relative z-20 w-full max-w-md rounded-3xl bg-white/20 backdrop-blur-2xl border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] p-6 text-white">
                 <button
                     type="button"
-                    onClick={() => setIsSearchOpen(false)}
-                    className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 flex items-center justify-center text-white transition-all active:scale-95 cursor-pointer"
+                    onClick={(e) => {
+                        e.stopPropagation();
+                        setIsSearchOpen(false);
+                    }}
+                    className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 flex items-center justify-center text-white transition-all active:scale-95 cursor-pointer z-30"
                 >
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                         <path d="M18 6L6 18M6 6l12 12" />
@@ -104,39 +95,29 @@ export default function NavBar() {
                         autoFocus
                     />
                 </div>
-
-                {/* <button
-                    type="button"
-                    onClick={() => {
-                        console.log("Searching for:", searchQuery);
-                        setIsSearchOpen(false);
-                    }}
-                    className="w-full h-12 rounded-2xl bg-white/90 hover:bg-white text-gray-950 font-semibold text-sm tracking-wide transition-all active:scale-[0.98] shadow-lg cursor-pointer"
-                >
-                    Search
-                </button> */}
             </div>
         </div>
     );
 
     // ===== GLASSMORPHIC MENU MODAL =====
     const menuModal = isMenuOpen && (
-        <div
-            className="fixed inset-0 z-[999999] flex items-center justify-center p-4"
-            style={{ pointerEvents: "auto" }}
-        >
+        <div className="fixed inset-0 z-[999999] flex items-center justify-center p-4">
             {/* Backdrop */}
             <div
-                className="absolute inset-0 bg-slate-950/60 backdrop-blur-md transition-opacity"
+                className="fixed inset-0 bg-slate-950/60 backdrop-blur-md transition-opacity z-10"
                 onClick={() => setIsMenuOpen(false)}
             />
 
             {/* Glassmorphic Menu Box */}
-            <div className="relative z-10 w-full max-w-xs rounded-3xl bg-white/20 backdrop-blur-2xl border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] p-6 text-white">
+            <div className="relative z-20 w-full max-w-xs rounded-3xl bg-white/20 backdrop-blur-2xl border border-white/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] p-6 text-white">
+                {/* Close Button */}
                 <button
                     type="button"
-                    onClick={() => setIsMenuOpen(false)}
-                    className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 flex items-center justify-center text-white transition-all active:scale-95 cursor-pointer"
+                    onClick={(e) => {
+                        e.stopPropagation();
+                        setIsMenuOpen(false);
+                    }}
+                    className="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 flex items-center justify-center text-white transition-all active:scale-95 cursor-pointer z-30"
                 >
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                         <path d="M18 6L6 18M6 6l12 12" />
@@ -153,7 +134,6 @@ export default function NavBar() {
                             href={linkNavigator(page)}
                             key={page}
                             onClick={() => {
-                                console.log("Navigating to:", page);
                                 setIsMenuOpen(false);
                             }}
                             className="w-full h-12 rounded-2xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-medium text-sm tracking-wide transition-all active:scale-[0.98] flex items-center justify-center cursor-pointer shadow-sm"
@@ -168,9 +148,7 @@ export default function NavBar() {
 
     return (
         <div className="relative w-full py-4 min-h-[120px] flex items-center">
-            {/* NEW HEADER STYLING INTEGRATED WITH EXISTING FUNCTIONALITY */}
             <header className="px-5 flex items-center gap-3 relative z-30 w-full max-w-7xl mx-auto select-none pointer-events-auto">
-                {/* Menu Button Trigger */}
                 <button
                     type="button"
                     onClick={handleOpenMenu}
@@ -189,39 +167,8 @@ export default function NavBar() {
                     </svg>
                     <span>Menu</span>
                 </button>
-
-                {/* Search Bar Trigger */}
-                {/* <button
-                    type="button"
-                    onClick={handleOpenSearch}
-                    className="flex-1 h-10 rounded-full bg-white/40 backdrop-blur-md flex items-center px-3.5 gap-2 shadow-sm border border-white/50 text-left transition-transform active:scale-[0.99] cursor-pointer touch-manipulation"
-                >
-                    <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="#333"
-                        strokeWidth="2"
-                        className="shrink-0 pointer-events-none"
-                    >
-                        <circle cx="11" cy="11" r="7" />
-                        <path d="M21 21l-4.3-4.3" />
-                    </svg>
-                    <span className="text-xs font-medium text-gray-700 truncate pointer-events-none">
-                        Find your...
-                    </span>
-                </button> */}
-
-                {/* Avatar
-                <div className="w-10 h-10 rounded-full overflow-hidden border-2 border-white/80 shadow-md shrink-0">
-                    <div className="w-full h-full bg-gradient-to-br from-amber-200 to-rose-300 flex items-center justify-center text-[11px] font-bold text-white">
-                        AM
-                    </div>
-                </div> */}
             </header>
 
-            {/* Render Modals dynamically into document.body */}
             {mounted &&
                 createPortal(
                     <>

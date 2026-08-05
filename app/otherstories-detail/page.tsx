@@ -96,7 +96,7 @@ export default function BiographyList() {
                             {categories.map((cat) => (
                                 <button
                                     key={cat}
-                                    className={`writing-mode-vertical rotate-180 ${cat === "Artists"
+                                    className={` ${cat === "Artists"
                                         ? "text-blue-600 font-semibold"
                                         : "text-gray-400 hover:text-gray-600"
                                         }`}
