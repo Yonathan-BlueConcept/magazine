@@ -56,9 +56,9 @@ const AntiquityHome: React.FC = () => {
                                             className="px-8 py-4 rounded-full bg-white/40 backdrop-blur-xl border border-white/80 text-black font-semibold text-sm tracking-wide shadow-lg hover:bg-white/60 hover:border-white transition-all duration-300 hover:scale-[1.02] active:scale-95">
                                             Read Full Story
                                         </Link>
-                                        <button className="px-8 py-4 rounded-full bg-black/10 backdrop-blur-md border border-black/15 text-black font-semibold text-sm tracking-wide shadow-sm hover:bg-black/20 hover:border-black/25 transition-all duration-300 hover:scale-[1.02] active:scale-95">
+                                        <Link href="/otherstories-detail" className="px-8 py-4 rounded-full bg-black/10 backdrop-blur-md border border-black/15 text-black font-semibold text-sm tracking-wide shadow-sm hover:bg-black/20 hover:border-black/25 transition-all duration-300 hover:scale-[1.02] active:scale-95">
                                             Other Stories
-                                        </button>
+                                        </Link>
                                     </div>
                                 </div>
 
@@ -111,7 +111,7 @@ const AntiquityHome: React.FC = () => {
                         </div>
 
                         {/* Mobile Glassmorphic Action Buttons Below Story Text */}
-                        <div className="flex flex-col gap-2.5 w-full">
+                        <div className="flex flex-col gap-2.5 w-full cursor-pointer">
                             <Link
                                 href={`/fullstory/${id}`}
                                 className="w-full py-3.5 rounded-full bg-white/50 backdrop-blur-xl border border-white/80 text-black font-semibold text-xs tracking-wide shadow-md text-center active:scale-98"
@@ -119,7 +119,7 @@ const AntiquityHome: React.FC = () => {
                                 Read Full Story
                             </Link>
 
-                            <Link href="/otherstories-detail" className="w-full py-3.5 rounded-full bg-black/10 backdrop-blur-md border border-black/15 text-black font-semibold text-xs tracking-wide shadow-sm text-center active:scale-98">
+                            <Link href="/otherstories-detail" className="w-full cursor-pointer py-3.5 rounded-full bg-black/10 backdrop-blur-md border border-black/15 text-black font-semibold text-xs tracking-wide shadow-sm text-center active:scale-98">
                                 Other Stories
                             </Link>
                         </div>
