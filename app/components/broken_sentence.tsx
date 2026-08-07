@@ -3,7 +3,7 @@ import React from "react";
 interface BrokenSentenceProps {
     /** Any input sentence string */
     sentence: string;
-    /** Grouping mode: "word" splits every word, "pair" splits every 2 words */
+    /** Explicit grouping mode override. If omitted, mode auto-detects based on word count */
     mode?: "word" | "pair";
     /** Tailwind gap class controlling vertical space between lines */
     gap?: string;
@@ -13,17 +13,20 @@ interface BrokenSentenceProps {
 
 export const BrokenSentence: React.FC<BrokenSentenceProps> = ({
     sentence,
-    mode = "word",
+    mode,
     gap = "gap-3",
-    className = "text-4xl sm:text-6xl font-serif font-bold  text-black uppercase",
+    className = "text-4xl sm:text-6xl font-serif font-bold text-black uppercase",
 }) => {
     if (!sentence) return null;
 
     const words = sentence.trim().split(/\s+/);
 
-    // Combine words into pairs if mode === "pair" (e.g. "THE", "SCENT OF", "ANTIQUITY REBORN")
+    // Auto-detect mode if not explicitly passed:
+    // 4 words or fewer -> "word", more than 4 words -> "pair"
+    const activeMode = mode ?? (words.length <= 4 ? "word" : "pair");
+
     const lines: string[] = [];
-    if (mode === "pair") {
+    if (activeMode === "pair") {
         for (let i = 0; i < words.length; i += 2) {
             lines.push(words.slice(i, i + 2).join(" "));
         }
