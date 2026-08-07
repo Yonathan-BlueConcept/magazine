@@ -67,125 +67,240 @@ export const mockStoryData: Story[] = [
         ]
     },
     {
-        id: "story-roman-perfume-flask",
-        title: "When History Smells Like Roses",
-        imageUrl: "https://media.istockphoto.com/id/597713483/photo/female-sculptures-at-cemetery.webp?a=1&b=1&s=612x612&w=0&k=20&c=1MDppZDs8ZA13E8gfiiKYo1QxKvzhBcLt1vczreQIwo=",
-        date: "2026-08-04",
-        caption:
-            "A team of archaeologists in the Negev Desert unearthed more than pottery; they found the fossil of an emotion 2,000 years old.",
-        pages: [
+        "id": "future-jobs-and-skills-2026",
+        "imageUrl": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d",
+        "title": "በዘመናዊው የሥራ ዓለም ተፈላጊ የሆኑ አምስት ዘርፎች እና የስኬት ክህሎቶች",
+        "date": "2026-08-07",
+        "caption": "የቴክኖሎጂ እና የአረንጓዴ ምጣኔ ሀብት ዕድገት የሥራውን ዓለም በከፍተኛ ሁኔታ እየለወጡት ይገኛሉ።",
+        "pages": [
             {
-                pageNumber: 1,
-                heroImage: {
-                    src: "https://images.unsplash.com/photo-1653858381366-7d1ec0b6b2d0?w=1200&auto=format&fit=crop&q=80",
-                    alt: "Classical Statue with Modern Overlay",
+                "pageNumber": 1,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d",
+                    "alt": "ዘመናዊ የሥራ ሁኔታ እና የቴክኖሎጂ አጠቃቀም"
                 },
-                contents: [
+                "contents": [
                     {
-                        id: "c1",
-                        type: "paragraph",
-                        text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+                        "id": "p1-1",
+                        "type": "paragraph",
+                        "text": "የዓለም አቀፉ የኢኮኖሚ መድረክ (World Economic Forum) እንዳመላከተው፤ በቴክኖሎጂ ምጥቀት እና ወደ አረንጓዴ ኢኮኖሚ በሚደረገው ሽግግር ምክንያት በሚቀጥሉት ጥቂት ዓመታት ውስጥ የዓለማችን አራተኛ እጅ የሥራ ዕድሎች መሠረታዊ ለውጥ ያስተናግዳሉ። ይህ ፈጣን ለውጥ አዳዲስ ዕድሎችን ይዞ ቢመጣም፣ ተወዳዳሪ ሆኖ ለመቀጠል ቀጣይነት ያለው ክህሎት ማዳበርን ግድ ይላል።"
                     },
                     {
-                        id: "c2",
-                        type: "callout",
-                        title: "Travel tip for history lovers:",
-                        text: "The best light to photograph ancient ruins is at sunrise, just before the heat sets in.",
-                    },
-                    {
-                        id: "c3",
-                        type: "photo",
-                        src: "https://images.unsplash.com/photo-1511485977113-f34c92461ad9?w=1200&auto=format&fit=crop&q=80",
-                        alt: "Exploring Ruins",
-                        caption: "Excavation site during early morning hours",
-                    },
-                ],
+                        "id": "c1-1",
+                        "type": "callout",
+                        "title": "💡 ለወደፊቱ አስፈላጊ የሚሆኑ ዋና ዋና ክህሎቶች",
+                        "text": "• አናሊቲካል ቲንኪንግ (የመተንተን አቅም)፦ መረጃዎችን በጥልቀት ማገናዘብ እና ምክንያታዊ ውሳኔ መስጠት።\n• የSTEM እና የኮምፒውተር ዕውቀት፦ በሳይንስ፣ ቴክኖሎጂ እና ሒሳብ ዘርፎች የጎላ ግንዛቤ መያዝ።\n• የፈጠራ እና የሰው ልጅ ትስስር ክህሎቶች፦ የቡድን ሥራ፣ ማዳመጥ፣ ድጋፍ መስጠት እና የታሪክ አቀራረብ (Storytelling)።"
+                    }
+                ]
             },
             {
-                pageNumber: 2,
-                heroImage: {
-                    src: "https://images.unsplash.com/photo-1544816155-12df9643f363?w=1200&auto=format&fit=crop&q=80",
-                    alt: "Ancient artifact restoration work in laboratory",
+                "pageNumber": 2,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+                    "alt": "የላቀ ቴክኖሎጂ እና የሳይበር ሴኪዩሪቲ"
                 },
-                contents: [
+                "contents": [
                     {
-                        id: "p2-c1",
-                        type: "paragraph",
-                        text: "The morning after the breakthrough, the atmosphere inside the restoration lab was charged with quiet anticipation.",
+                        "id": "p2-1",
+                        "type": "paragraph",
+                        "text": "ከቴክኖሎጂ ዕድገት ጋር ተያይዞ በይፋ ብቅ እያሉ ያሉ አዳዲስ የሙያ መስኮች የሥራውን ገበያ እያቀያየሩት ይገኛሉ።"
                     },
                     {
-                        id: "p2-c2",
-                        type: "quote",
-                        quote: "Scent is the most intense form of memory because it bypasses language entirely.",
-                        author: "Dr. Marcus Vance",
+                        "id": "c2-1",
+                        "type": "callout",
+                        "title": "🚀 1. አዳዲስ የቴክኖሎጂ እና የኤአይ (AI) ሙያዎች",
+                        "text": "የፕሮምፕት ኢንጂነሪንግ፣ የኤአይ ኤቲክስ እና ሴኪዩሪቲ፣ የቢግ ዳታ መሃንዲስነት፣ የሳይበር ሴኪዩሪቲ እና የብሎክቼይን ቴክኖሎጂ ባለሙያዎች ፍላጎታቸው በከፍተኛ ሁኔታ እየጨመረ ይገኛል።"
                     },
-                ],
+                    {
+                        "id": "c2-2",
+                        "type": "callout",
+                        "title": "🌱 2. የአረንጓዴ ኢኮኖሚ እና ዘላቂ ልማት ሥራዎች",
+                        "text": "የአየር ንብረት ለውጥን ለመከላከል የሚደረጉ ጥረቶች በታዳሽ ኃይል፣ በዘመናዊ ከተማ ግንባታ (Smart Architecture) እና በአካባቢ ጥበቃ ዘርፎች ሚሊዮናዊ የሥራ ዕድሎችን እየፈጠሩ ነው።"
+                    }
+                ]
             },
-        ],
+            {
+                "pageNumber": 3,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d",
+                    "alt": "የሕክምና እና የእጅ ሙያ ዘርፎች"
+                },
+                "contents": [
+                    {
+                        "id": "c3-1",
+                        "type": "callout",
+                        "title": "🩺 3. የጤና እና የእንክብካቤ ዘርፍ",
+                        "text": "የዓለማችን ሕዝብ ዕድሜ እየጨመረ በመሄዱ ምክንያት የሕክምና ባለሙያዎች፣ የሥነ-ልቦና አማካሪዎች እና የእንክብካቤ ሰጪዎች ተፈላጊነት አሁንም ከፍተኛ ነው።"
+                    },
+                    {
+                        "id": "c3-2",
+                        "type": "callout",
+                        "title": "🛠️ 4. ዘመናዊ የእጅ ሙያዎች እና የግብርና ኢንጂነሪንግ",
+                        "text": "የቴክኒክ ጥገናዎች፣ የኤሌክትሪክ ሥራዎች እና በኢንጂነሪንግ የታገዙ የግብርና ምርት ማሳደጊያ ዘዴዎች ከቀደመው በበለጠ የረቀቀ ክህሎትን ይፈልጋሉ።"
+                    },
+                    {
+                        "id": "c3-3",
+                        "type": "callout",
+                        "title": "🎨 5. የፈጠራ እና ጥበብ ዘርፎች",
+                        "text": "የሰው ልጅ ስሜት እና የፈጠራ አቅም በሚጠይቁ እንደ ደራሲነት፣ አዘጋጅነት፣ ሙዚቃ እና ትወና ባሉ ዘርፎች የሰው ልጅ ሚና ተካፌ የለውም።"
+                    },
+                    {
+                        "id": "q3-1",
+                        "type": "quote",
+                        "quote": "ተደጋጋሚ እና አውቶሜት የሚደረጉ አሰራሮች በማሽን ቢተኩም፣ የሰው ልጅ ማህበራዊ ትስስር፣ ርህራሄ እና የፈጠራ አስተሳሰብ የወደፊቱ የስኬት ቁልፎች ናቸው።",
+                        "author": "የሥራ ገበያ ተንታኞች"
+                    }
+                ]
+            }
+        ]
     },
     {
-        id: "story-sunken-library-alexandria",
-        title: "Echoes in the Abyss: Uncovering the Lost Scrolls of Alexandria's Harbor",
-        imageUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=612&auto=format&fit=crop&q=80",
-        date: "2026-08-04",
-        caption:
-            "Deep beneath the surface of the Eastern Harbour, marine archeologists retrieved sealed lead containers holding preserved papyrus untouched for millennia.",
-        pages: [
+        "id": "lampadina-ai-amharic-tigrinya-chatbot",
+        "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+        "title": "ላምፓዲና ኤአይ (Lampadina AI)፦ በአማርኛ እና በትግርኛ አገልግሎት የሚሰጠው የፈጠራ ውጤት",
+        "date": "2023-12-28",
+        "caption": "በአውስትራሊያ የሚኖሩ ኢትዮጵያውያን ባለሙያዎች የቋንቋ እንቅፋትን ለመቅረፍ የገነቡት አዲሱ የኤአይ ቻትቦት።",
+        "pages": [
             {
-                pageNumber: 1,
-                heroImage: {
-                    src: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&auto=format&fit=crop&q=80",
-                    alt: "Underwater archeologist diving near ancient stone ruins",
+                "pageNumber": 1,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+                    "alt": "የሰው ሰራሽ አስተውሎት ቴክኖሎጂ እና ዲጂታል ትስስር"
                 },
-                contents: [
+                "contents": [
                     {
-                        id: "c1",
-                        type: "paragraph",
-                        text: "Diving into the silt-laden waters of Alexandria feels like stepping through a veil in time. Beneath eight meters of water lie the submerged royal quarters where Cleopatra once walked, now encrusted with coral and barnacles.",
+                        "id": "p1-1",
+                        "type": "paragraph",
+                        "text": "'ላምፓዲና ኤአይ' በአውስትራሊያ በሚኖሩ ኢትዮጵያውያን ባለሙያዎች የተገነባ የሰው ሠራሽ አስተውሎት (AI) ቻትቦት ሲሆን፣ በዋናነት በአማርኛ እና በትግርኛ ቋንቋዎች የተዘጋጁ መረጃዎችን እና ምላሾችን ለተጠቃሚዎች ለማቅረብ የተነደፈ ነው።"
                     },
                     {
-                        id: "c2",
-                        type: "callout",
-                        title: "Diving Tip:",
-                        text: "Currents in the harbor can shift abruptly; always maintain contact with the surface line during excavation dives.",
+                        "id": "c1-1",
+                        "type": "callout",
+                        "title": "💡 የፈጠራው ዋና ዓላማ",
+                        "text": "አብዛኞቹ የቴክኖሎጂ ውጤቶች በእንግሊዘኛ ቋንቋ ብቻ የቀረቡ በመሆናቸው ምክንያት የሚፈጠረውን የመረጃ እና የትምህርት ዕድል ክፍተት መሙላት ነው። በተለይም በውጭ አገራት የሚኖሩ ወገኖች የቋንቋ እንቅፋት ሳይገድላቸው መረጃ እንዲያገኙ ያግዛል።"
                     },
                     {
-                        id: "c3",
-                        type: "photo",
-                        src: "https://images.unsplash.com/photo-1682687220063-4742bd7fd538?w=1200&auto=format&fit=crop&q=80",
-                        alt: "Submerged stone pillar on sea floor",
-                        caption: "A fallen granite column from the Ptolemaic palace complex",
-                    },
-                ],
+                        "id": "p1-2",
+                        "type": "paragraph",
+                        "text": "የፕሮጀክቱ መሥራች ሩት ብርሃን እንደምትገልጸው፣ ሥርዓቱን ለመገንባት ከአንድ ዓመት ተኩል በላይ የወሰደ ሲሆን፣ ዋናው ፈተና በአማርኛ እና በትግርኛ የተዘጋጁ የዲጂታል መረጃዎች እጥረት ነበር። በመሆኑም መረጃዎችን ከሌሎች ቋንቋዎች ወደ ሀገር ውስጥ ባህል እና ዐውድ በማስማማት የማስገባት ሥራ ተከናውኗል።"
+                    }
+                ]
             },
             {
-                pageNumber: 2,
-                heroImage: {
-                    src: "https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=1200&auto=format&fit=crop&q=80",
-                    alt: "Ancient manuscript under magnifying lens in conservation laboratory",
+                "pageNumber": 2,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1531482615713-2afd69097998",
+                    "alt": "የሰው ልጅ እና የቴክኖሎጂ ውይይት"
                 },
-                contents: [
+                "contents": [
                     {
-                        id: "p2-c1",
-                        type: "paragraph",
-                        text: "Using specialized multispectral imaging, conservators began scanning the damp papyrus layers, revealing Greek astronomical calculations previously thought lost to history.",
+                        "id": "p2-1",
+                        "type": "paragraph",
+                        "text": "ከዚህ በታች የቀረቡት የቃለ-መጠይቅ ምሳሌዎች ቻትቦቱ ለተለያዩ ጥያቄዎች የሚሰጣቸውን ምላሾች ባህሪ ያሳያሉ፦"
                     },
                     {
-                        id: "p2-c2",
-                        type: "quote",
-                        quote: "Holding a scroll that hasn't been read in two thousand years makes you feel less like a scientist and more like a time traveler.",
-                        author: "Elena Rostova",
+                        "id": "i2-1",
+                        "type": "interview",
+                        "interviewer": "ጠያቂ",
+                        "interviewee": "ላምፓዲና ኤአይ",
+                        "question": "ዓለም ላይ ስላለው ነገር በሙሉ መረጃ አለህ?",
+                        "answer": "እንደ AI የቋንቋ ሞዴል በሰለጠንኩባቸው በርካታ መረጃዎች ላይ ተመስርቼ ምላሽ መስጠት እችላለሁ። ነገር ግን በግንዛቤዬ ላይ የተወሰኑ ገደቦች ሊኖሩ ይችላሉ፤ እንዲሁም ሁልጊዜ ወቅታዊ መረጃ ላይገኝ ይችላል።"
                     },
                     {
-                        id: "p2-c3",
-                        type: "interview",
-                        interviewer: "Sarah Jenkins",
-                        interviewee: "Dr. Aris Thorne",
-                        question: "How did organic papyrus survive under water for so long?",
-                        answer: "The sealed lead cylindrical containers created an anaerobic environment, completely starving destructive microbes of oxygen.",
+                        "id": "i2-2",
+                        "type": "interview",
+                        "interviewer": "ጠያቂ",
+                        "interviewee": "ላምፓዲና ኤአይ",
+                        "question": "የሰዎችን የሥራ ዕድል ትቀማለህ?",
+                        "answer": "የኤአይ ቴክኖሎጂ የተነደፈው የሰውን ልጅ አቅም ለማገዝ እና ተደጋጋሚ ሥራዎችን ለማቃለል እንጂ ሰዎችን ሙሉ በሙሉ ለመተካት አይደለም። ይህም ሰዎች በበለጠ የፈጠራ ሥራዎች ላይ እንዲያተኩሩ ያግዛል።"
                     },
-                ],
+                    {
+                        "id": "i2-3",
+                        "type": "interview",
+                        "interviewer": "ጠያቂ",
+                        "interviewee": "ላምፓዲና ኤአይ",
+                        "question": "የምትወደው መጽሐፍ የቱ ነው?",
+                        "answer": "እንደ ማሽን የራሴ ስሜት ወይም የግል ምርጫ የለኝም። ነገር ግን የእርስዎን ፍላጎት መሰረት በማድረግ መጻሕፍትን እንድመክርዎ ወይም እንድንወያይ ልረዳዎ እችላለሁ።"
+                    }
+                ]
             },
-        ],
+            {
+                "pageNumber": 3,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+                    "alt": "የቴክኖሎጂ አጠቃቀም እና የማህበረሰብ እድገት"
+                },
+                "contents": [
+                    {
+                        "id": "p3-1",
+                        "type": "paragraph",
+                        "text": "ላምፓዲና ኤአይ ከተጠቃሚዎች ከሚቀርቡለት ጥያቄዎች እየተማረ የሚሄድና በጊዜ ሂደት አገልግሎቱን የሚያሻሽል ሲሆን፣ በአሁኑ ወቅት በድረ-ገጽ በኩል አገልግሎት በመስጠት ላይ ይገኛል።"
+                    },
+                    {
+                        "id": "q3-1",
+                        "type": "quote",
+                        "quote": "ቴክኖሎጂ እንደ አጠቃቀማችን መልካምም ጎጂም ሊሆን ይችላል። ኤአይን እንደ ጠላት ከመፍራት ይልቅ ጊዜን ለመቆጠብ እና እውቀትን ለማበልጸግ እንደ አጋዥ ረዳት ልንጠቀምበት ይገባል።",
+                        "author": "ሩት ብርሃን (የላምፓዲና ኤአይ መሥራች)"
+                    }
+                ]
+            },
+
+        ]
+    },
+    {
+        "id": "future-robot-warfare-2026",
+        "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+        "title": "በመጪው ዘመን በአገራት መካከል የሚደረገው የሮቦቶች የጦርነት ምዕራፍ",
+        "date": "2026-05-22",
+        "caption": "በዩክሬን እና ሩሲያ መካከል ያለው ግጭት በሰው አልባ መሳሪያዎች እና በኤአይ (AI) የሚመሩ ተዋጊዎች የወደፊቱን ወታደራዊ ቴክኖሎጂ እየለወጠው ይገኛል።",
+        "pages": [
+            {
+                "pageNumber": 1,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+                    "alt": "በራሱ የሚንቀሳቀስ ዘመናዊ የሮቦት ጦር መሳሪያ"
+                },
+                "contents": [
+                    {
+                        "id": "p1-1",
+                        "type": "paragraph",
+                        "text": "በዩክሬን እና ሩሲያ መካከል እየተካሄደ ያለው ግጭት የወታደራዊ ቴክኖሎጂን አቅጣጫ በፍጥነት እየቀየረው ይገኛል። የጦር መሳሪያ አምራች ተቋማት እንደሚገልጹት፣ በቅርብ የወደፊት ጊዜያት የሮቦት እና የሰው አልባ መሳሪያዎች ቁጥር ከሰው ወታደሮች በልጦ በጦር ሜዳ ላይ የሚሰማራበት ዘመን እውን ይሆናል።"
+                    },
+                    {
+                        "id": "c1-1",
+                        "type": "callout",
+                        "title": "🎖️ በየብስ እና በአየር የሚደረጉ የሮቦት ክዋኔዎች",
+                        "text": "• ሙሉ በሙሉ በሰው አልባ መሳሪያዎች የተከናወኑ የጦር ሜዳ እርምጃዎች ውጤታማ መሆናቸው ታይቷል።\n• የየብስ ሮቦቶች የጠላት ሰራዊት እንቅስቃሴን ለሳምንታት ገድበው ለማቆየት እና ፈንጂዎችን ለማስወገድ ጥቅም ላይ እየዋሉ ነው።\n• ሮቦቶች ከሌሎች ሮቦቶች ጋር በቀጥታ ውጊያ የሚገጥሙበት አዲስ የጦርነት ምዕራፍ እየተከፈተ ይገኛል።"
+                    }
+                ]
+            },
+            {
+                "pageNumber": 2,
+                "heroImage": {
+                    "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933",
+                    "alt": "ሰው አልባ ድሮኖች እና የኤአይ ቴክኖሎጂ"
+                },
+                "contents": [
+                    {
+                        "id": "p2-1",
+                        "type": "paragraph",
+                        "text": "ዓለም አቀፍ የመከላከያ ቴክኖሎጂ ተቋማት እንደ 'ዩፎርስ' እና 'አንዱሪል' ያሉ ድርጅቶች በሰው ሰራሽ አስተውሎት የሚዘወሩ እና የሰው ልጅ ቀጥተኛ እገዛ ሳያስፈልጋቸው በራሳቸው ውሳኔ የሚንቀሳቀሱ ተዋጊ ጄቶች እና ድሮኖችን እያመረቱ ነው።"
+                    },
+                    {
+                        "id": "c2-1",
+                        "type": "callout",
+                        "title": "🌐 የኃያላን አገራት የቴክኖሎጂ ፉክክር",
+                        "text": "• አሜሪካ የመከላከያ ኃይሏ ለሰው ሰራሽ አስተውሎት (AI) ቅድሚያ የሚሰጥ የውጊያ ግንባር እንዲሆን መመሪያ አስተላልፋለች።\n• ቻይና በሰው ሰራሽ አስተውሎት የሚመራ ዘመናዊ የወታደራዊ ስርአት በመገንባት ላይ ትገኛለች።\n• በአየር ላይ እየተደረጉ ያሉ የድሮኖች እርስ በእርስ ውጊያዎች በቅርቡ ወደ የብስ ውጊያ መሸጋገራቸው የማይቀሬ እንደሆነ ተንታኞች ይገልጻሉ።"
+                    },
+                    {
+                        "id": "q2-1",
+                        "type": "quote",
+                        "quote": "የቀድሞዎቹ ድሮኖች በሰው ቁጥጥር የሚመሩ ነበሩ፤ የወደፊቱ ወታደራዊ ቴክኖሎጂ ግን በራስ ገዝ የኤአይ ስርአት የታገዘ እና ሮቦቶች ከሮቦቶች ጋር የሚዋጉበት ይሆናል።",
+                        "author": "የወታደራዊ ስትራቴጂ ተመራማሪዎች"
+                    }
+                ]
+            }
+        ]
     }
+
 ];
