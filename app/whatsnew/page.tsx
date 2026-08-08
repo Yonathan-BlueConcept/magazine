@@ -58,7 +58,7 @@ const WhatsNewCard = () => {
                                     What's New
                                 </span>
                                 <h1 className="text-[1.35rem] font-bold text-gray-900 leading-snug mt-2 tracking-tight">
-                                    A What’s New page showcases the latest updates & fresh contents.
+                                    Latest updates & fresh contents.
                                 </h1>
                             </div>
 
@@ -129,22 +129,23 @@ const WhatsNewCard = () => {
                         >
                             {/* Sticky Back Button Container */}
                             <div className="sticky top-0 z-30 pointer-events-none h-0">
+                                {/* Back Button (Left) */}
                                 <button
                                     onClick={() => setSelectedStory(null)}
                                     className="
-                    pointer-events-auto
-                    absolute top-4 left-4
-                    flex items-center justify-center
-                    w-10 h-10
-                    rounded-full
-                    bg-white/80 backdrop-blur-md
-                    border border-white/50
-                    shadow-lg
-                    text-gray-800
-                    hover:bg-white
-                    active:scale-95
-                    transition-all duration-200
-                  "
+      pointer-events-auto
+      absolute top-4 left-4
+      flex items-center justify-center
+      w-10 h-10
+      rounded-full
+      bg-white/80 backdrop-blur-md
+      border border-white/50
+      shadow-lg
+      text-gray-800
+      hover:bg-white
+      active:scale-95
+      transition-all duration-200
+    "
                                     aria-label="Go back"
                                 >
                                     <svg
@@ -158,6 +159,39 @@ const WhatsNewCard = () => {
                                         className="w-5 h-5"
                                     >
                                         <path d="M15 18l-6-6 6-6" />
+                                    </svg>
+                                </button>
+
+                                {/* Close Button (Right) */}
+                                <button
+                                    onClick={() => setSelectedStory(null)}
+                                    className="
+      pointer-events-auto
+      absolute top-4 right-4
+      flex items-center justify-center
+      w-10 h-10
+      rounded-full
+      bg-white/80 backdrop-blur-md
+      border border-white/50
+      shadow-lg
+      text-gray-800
+      hover:bg-white
+      active:scale-95
+      transition-all duration-200
+    "
+                                    aria-label="Close"
+                                >
+                                    <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        strokeWidth="2.2"
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        className="w-5 h-5"
+                                    >
+                                        <path d="M18 6L6 18M6 6l12 12" />
                                     </svg>
                                 </button>
                             </div>

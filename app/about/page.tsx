@@ -7,6 +7,7 @@ import Link from "next/link";
 import AntiquityBottomNavbar from "../components/bottom_nav_bar";
 import BrokenSentence from "../components/broken_sentence";
 import NavBar from "../components/nav_bar";
+import KelematLogo from "../components/logo";
 
 
 /**
@@ -22,7 +23,7 @@ const AntiquityAbout: React.FC = () => {
     const phoneNumber = "0931726281";
     // Replace with your desired image URL or dynamic asset
     const aboutImageUrl =
-        "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=1000";
+        "https://qtbglyvbozgynuwlflaw.supabase.co/storage/v1/object/public/Kelemat%20Education/K%20magazine.jpg";
 
     return (
         <div>
@@ -45,9 +46,7 @@ const AntiquityAbout: React.FC = () => {
                             <div className="grid grid-cols-12 gap-8 items-center">
                                 {/* Left Column: Heading + Content + Contact Card */}
                                 <div className="col-span-12 lg:col-span-7 flex flex-col items-start z-20">
-                                    <h1 className="text-6xl lg:text-7xl xl:text-8xl leading-[0.9] font-black tracking-tighter uppercase text-black select-none">
-                                        <BrokenSentence sentence={title} />
-                                    </h1>
+                                    <KelematLogo />
 
                                     {/* Mission Statement Glass Card */}
                                     <div className="mt-8 p-6 rounded-3xl bg-white/30 backdrop-blur-xl border border-white/80 shadow-lg text-black max-w-xl">
@@ -120,7 +119,7 @@ const AntiquityAbout: React.FC = () => {
                     {/* Mobile Content */}
                     <main className="px-6 py-6 flex-1 flex flex-col justify-center items-start gap-5">
                         {/* Primary Text */}
-                        <BrokenSentence sentence={title} />
+                        <KelematLogo />
 
                         {/* Mobile Image Container */}
                         <div className="w-full h-[220px] rounded-2xl overflow-hidden shadow-xl border-2 border-white/40 shrink-0">

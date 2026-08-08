@@ -3,6 +3,7 @@
 import Link from "next/link";
 import React, { useState, useEffect, useCallback } from "react";
 import { createPortal } from "react-dom";
+import KelematLogo from "./logo";
 
 export default function NavBar() {
     const [isSearchOpen, setIsSearchOpen] = useState(false);
@@ -148,7 +149,7 @@ export default function NavBar() {
 
     return (
         <div className="relative w-full py-4 min-h-[120px] flex items-center">
-            <header className="px-5 flex items-center gap-3 relative z-30 w-full max-w-7xl mx-auto select-none pointer-events-auto">
+            <header className="px-5 flex items-center justify-between gap-3 relative z-30 w-full max-w-7xl mx-auto select-none pointer-events-auto">
                 <button
                     type="button"
                     onClick={handleOpenMenu}
@@ -167,6 +168,7 @@ export default function NavBar() {
                     </svg>
                     <span>Menu</span>
                 </button>
+                <KelematLogo />
             </header>
 
             {mounted &&
