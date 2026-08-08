@@ -41,7 +41,7 @@ export const stories: Story[] = [
         "description": "ገበያ ዳላ (Gebeya Dala) የፈለጉትን የመተግበሪያ (App) ሀሳብ በአማርኛ፣ በስዋሂሊ፣ በኦሮምኛ፣ በሀውሳ እና በሌሎች የአፍሪካ ቋንቋዎች በመግለጽ በጥቂት ደቂቃዎች ውስጥ ዝግጁ የሆነ ሶፍትዌር እና መተግበሪያ ለመገንባት የሚያስችል አዲሱ የኤአይ ቴክኖሎጂ ነው። ምንም ዓይነት የኮዲንግ (Coding) እውቀት ሳያስፈልግ የውሂብ ጎታዎችን፣ የክፍያ ስርአቶችን (እንደ M-Pesa እና Flutterwave) እና የተጠቃሚ መለያዎችን ያካተቱ ሙሉ መተግበሪያዎችን በአጭር ጊዜ ውስጥ ለመፍጠር ያስችላል።",
         "location": "አዲስ አበባ፣ ኢትዮጵያ",
         "date": "2026-08-07",
-        "img": "https://qtbglyvbozgynuwlflaw.supabase.co/storage/v1/object/public/Kelemat%20Education/yene%20sekay%20exam%20app.jpg",
+        "img": "https://qtbglyvbozgynuwlflaw.supabase.co/storage/v1/object/public/Kelemat%20Education/gebyadala.jpg",
         "exploreMoreLink": "https://dala.gebeya.com/",
         "contactUsLink": "https://dala.gebeya.com/"
     }
