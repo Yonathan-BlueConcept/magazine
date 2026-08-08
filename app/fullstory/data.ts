@@ -7,7 +7,7 @@ import { Story } from "./data_structure";
 export const mockStoryData: Story[] = [
     {
         "id": "ai-critical-thinking-warning-2026",
-        "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGFpfGVufDB8fDB8fHww",
+        "imageUrl": "https://images.unsplash.com/photo-1713345248737-2698000f143d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGFpfGVufDB8fDB8fHww",
         "title": "የኤአይ (AI) ፈጣን ምላሾች የማሰብ አቅማችንን ሊያዳክሙት ይችላሉ?",
         "date": "2026-05-18",
         "caption": "በኤአይ ፈጣን ምላሾች መተማመን በራሳችን በጥልቀት የማሰብ እና የመመርመር ልምዳችንን ሊያዳክመው እንደሚችል ባለሙያዎች አስጠነቀቁ።",
@@ -22,13 +22,13 @@ export const mockStoryData: Story[] = [
                     {
                         "id": "p1-1",
                         "type": "paragraph",
-                        "text": "በእንግሊዝ የሚገኘው የ'ሮያል ኦብዘርቫቶሪ ግሪንዊች' ተቋም ባለሙያዎች ማስጠንቀቂያ አስተላላፊተዋል። ይኸውም ለሁሉም ጥያቄዎቻችን ከኤአይ (AI) አፕሊኬሽኖች ፈጣን እና ዝግጁ ምላሽ ማግኘታችን፤ በራሳችን በጥልቀት የማሰብ፣ የመመርመር እና ችግሮችን የማስላት አቅማችንን በጊዜ ሂደት ሊያዳክመው ይችላል ብለዋል።"
+                        "text": "በእንግሊዝ የሚገኘው የ'ሮያል ኦብዘርቫቶሪ ግሪንዊች' ተቋም ባለሙያዎች ማስጠንቀቂያ አስተላልፈዋል። ይኸውም ለሁሉም ጥያቄዎቻችን ከኤአይ (AI) አፕሊኬሽኖች ፈጣን እና ዝግጁ ምላሽ ማግኘታችን፤ በራሳችን በጥልቀት የማሰብ፣ የመመርመር እና ችግሮችን የማስላት አቅማችንን በጊዜ ሂደት ሊያዳክመው ይችላል ብለዋል።"
                     },
                     {
                         "id": "c1-1",
                         "type": "callout",
                         "title": "ዋና ዋና ስጋቶች",
-                        "text": "• የመጠየቅ ፍላጎት መቀነስ፦ ኤአይ ወዲያውኑ ምላሽ ሲሰጠን፣ በጥልቀት የመጠየቅ፣ መረጃዎችን የመፈለግ እና ሃሳቦችን የመፈተሽ ልምዳችን ይቋረጣል።\n• ያልተጠበቁ ግኝቶችን ማጣት፦ በታሪክ ውስጥ ሳይንቲስቶች መረጃ ሲፈልጉ፣ ሲሳሳቱ እና ሲመራመሩ የሚያልፉበት ሂደት በኋላ ላይ ለሰው ልጅ ጥቅም የዋሉ በርካታ ያልተጠበቁ ግኝቶች እንዲገኙ አድርጓል። ኤአይ ግን ይህንን ሂደቱን ያስቀረዋል።\n• መረጃን በራስ አለማረጋገጥ፦ እንደ ዊኪፒዲያ ባሉ ቀደምት የኢንተርኔት ምንጮች ላይ ሰዎች ወደ ዋናው የመረጃ ምንጭ በመሄድ ትክክለኛነቱን ያረጋግጡ ነበር። ኤአይ ግን ሁሉንም አዘጋጅቶ ስለሚሰጥ፣ ሰዎች መረጃው እውነተኛ መሆኑን የመመርመር ልምዳቸው ይቀንሳል።"
+                        "text": "• የመጠየቅ ፍላጎት መቀነስ፦ ኤአይ ወዲያውኑ ምላሽ ሲሰጠን፣ በጥልቀት የመጠየቅ፣ መረጃዎችን የመፈለግ እና ሃሳቦችን የመፈተሽ ልምዳችን ይቋረጣል።\n• ያልተጠበቁ ግኝቶችን ማጣት፦ በታሪክ ውስጥ ሳይንቲስቶች መረጃ ሲፈልጉ፣ ሲሳሳቱ እና ሲመራመሩ የሚያልፉበት ሂደት በኋላ ላይ ለሰው ልጅ ጥቅም የዋሉ በርካታ ያልተጠበቁ ግኝቶች እንዲገኙ አድርጓል። ኤአይ ግን ይህንን ሂደት ያስቀረዋል።\n• መረጃን በራስ አለማረጋገጥ፦ እንደ ዊኪፒዲያ ባሉ ቀደምት የኢንተርኔት ምንጮች ላይ ሰዎች ወደ ዋናው የመረጃ ምንጭ በመሄድ ትክክለኛነቱን ያረጋግጡ ነበር። ኤአይ ግን ሁሉንም አዘጋጅቶ ስለሚሰጥ፣ ሰዎች መረጃው እውነተኛ መሆኑን የመመርመር ልምዳቸው ይቀንሳል።"
                     }
                 ]
             },
@@ -42,13 +42,13 @@ export const mockStoryData: Story[] = [
                     {
                         "id": "p2-1",
                         "type": "paragraph",
-                        "text": "ሁለት ተማሪዎች የቤት ውስጥ ተክላቸው ቅጠል ለምን እንደዋዛ/እንደወါየ ለማወቅ ያደረጉትን ሙከራ እንደ ምሳሌ እንውሰድ፦"
+                        "text": "ሁለት ተማሪዎች የቤት ውስጥ ተክላቸው ቅጠል ለምን እንደጠወለገ ለማወቅ ያደረጉትን ሙከራ እንደ ምሳሌ እንውሰድ፦"
                     },
                     {
                         "id": "c2-1",
                         "type": "callout",
                         "title": "❌ የኤአይ ፈጣን ምላሽ (ያለ ምርምር የተቀበለ ተማሪ)",
-                        "text": "ተማሪ 'ሀ' ኤአይን፡ 'የተክሌ ቅጠሎች ለምን ወደ ብጫነት ተቀየሩ?' ብሎ ይጠይቃል። ኤአይ ወዲያውኑ፡ 'በጣም ውኃ ስለጠጣ ነው' ብሎ ይመልስለታል። ተማሪ 'ሀ' ምላሹን ያለ ምንም ጥርጣሬ ተቀብሎ ውኃ ማጣጣቱን ያቆማል። ነገር ግን የቅጠል መዋየት በብርሃን ማነስ፣ በአፈር ችግር ወይም በፖታሺየም እጥረት ሊከሰት እንደሚችል ሳያውቅ ይቀራል።"
+                        "text": "ተማሪ 'ሀ' ኤአይን፡ 'የተክሌ ቅጠሎች ለምን ወደ ብጫነት ተቀየሩ?' ብሎ ይጠይቃል። ኤአይ ወዲያውኑ፡ 'በጣም ውኃ ስለጠጣ ነው' ብሎ ይመልስለታል። ተማሪ 'ሀ' ምላሹን ያለ ምንም ጥርጣሬ ተቀብሎ ውኃ ማጣጣቱን ያቆማል። ነገር ግን የቅጠል መጠውለግ በብርሃን ማነስ፣ በአፈር ችግር ወይም በፖታሺየም እጥረት ሊከሰት እንደሚችል ሳያውቅ ይቀራል።"
                     },
                     {
                         "id": "c2-2",
@@ -83,7 +83,7 @@ export const mockStoryData: Story[] = [
                     {
                         "id": "p1-1",
                         "type": "paragraph",
-                        "text": "የዓለም አቀፉ የኢኮኖሚ መድረክ (World Economic Forum) እንዳመላከተው፤ በቴክኖሎጂ ምጥቀት እና ወደ አረንጓዴ ኢኮኖሚ በሚደረገው ሽግግር ምክንያት በሚቀጥሉት ጥቂት ዓመታት ውስጥ የዓለማችን አራተኛ እጅ የሥራ ዕድሎች መሠረታዊ ለውጥ ያስተናግዳሉ። ይህ ፈጣን ለውጥ አዳዲስ ዕድሎችን ይዞ ቢመጣም፣ ተወዳዳሪ ሆኖ ለመቀጠል ቀጣይነት ያለው ክህሎት ማዳበርን ግድ ይላል።"
+                        "text": "የዓለም አቀፉ የኢኮኖሚ መድረክ (World Economic Forum) እንዳመላከተው፤ በቴክኖሎጂ ምጥቀት እና ወደ አረንጓዴ ኢኮኖሚ በሚደረገው ሽግግር ምክንያት፣ በሚቀጥሉት ጥቂት ዓመታት ውስጥ የዓለማችን አንድ አራተኛ የሥራ ዕድሎች መሠረታዊ ለውጥ ያስተናግዳሉ። ይህ ፈጣን ለውጥ አዳዲስ ዕድሎችን ይዞ ቢመጣም፣ ተወዳዳሪ ሆኖ ለመቀጠል ቀጣይነት ያለው ክህሎት ማዳበርን ግድ ይላል።"
                     },
                     {
                         "id": "c1-1",
@@ -142,7 +142,7 @@ export const mockStoryData: Story[] = [
                         "id": "c3-3",
                         "type": "callout",
                         "title": "🎨 5. የፈጠራ እና ጥበብ ዘርፎች",
-                        "text": "የሰው ልጅ ስሜት እና የፈጠራ አቅም በሚጠይቁ እንደ ደራሲነት፣ አዘጋጅነት፣ ሙዚቃ እና ትወና ባሉ ዘርፎች የሰው ልጅ ሚና ተካፌ የለውም።"
+                        "text": "የሰው ልጅ ስሜት እና የፈጠራ አቅም በሚጠይቁ እንደ ደራሲነት፣ አዘጋጅነት፣ ሙዚቃ እና ትወና ባሉ ዘርፎች የሰው ልጅ ተኪ የለውም።"
                     },
                     {
                         "id": "q3-1",
@@ -156,7 +156,7 @@ export const mockStoryData: Story[] = [
     },
     {
         "id": "lampadina-ai-amharic-tigrinya-chatbot",
-        "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+        "imageUrl": "https://qtbglyvbozgynuwlflaw.supabase.co/storage/v1/object/public/Kelemat%20Education/lampadinaai.jpg",
         "title": "ላምፓዲና ኤአይ (Lampadina AI)፦ በአማርኛ እና በትግርኛ አገልግሎት የሚሰጠው የፈጠራ ውጤት",
         "date": "2023-12-28",
         "caption": "በአውስትራሊያ የሚኖሩ ኢትዮጵያውያን ባለሙያዎች የቋንቋ እንቅፋትን ለመቅረፍ የገነቡት አዲሱ የኤአይ ቻትቦት።",
@@ -164,7 +164,7 @@ export const mockStoryData: Story[] = [
             {
                 "pageNumber": 1,
                 "heroImage": {
-                    "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+                    "src": "https://qtbglyvbozgynuwlflaw.supabase.co/storage/v1/object/public/Kelemat%20Education/lampadinaai.jpg",
                     "alt": "የሰው ሰራሽ አስተውሎት ቴክኖሎጂ እና ዲጂታል ትስስር"
                 },
                 "contents": [
@@ -189,44 +189,6 @@ export const mockStoryData: Story[] = [
             {
                 "pageNumber": 2,
                 "heroImage": {
-                    "src": "https://images.unsplash.com/photo-1531482615713-2afd69097998",
-                    "alt": "የሰው ልጅ እና የቴክኖሎጂ ውይይት"
-                },
-                "contents": [
-                    {
-                        "id": "p2-1",
-                        "type": "paragraph",
-                        "text": "ከዚህ በታች የቀረቡት የቃለ-መጠይቅ ምሳሌዎች ቻትቦቱ ለተለያዩ ጥያቄዎች የሚሰጣቸውን ምላሾች ባህሪ ያሳያሉ፦"
-                    },
-                    {
-                        "id": "i2-1",
-                        "type": "interview",
-                        "interviewer": "ጠያቂ",
-                        "interviewee": "ላምፓዲና ኤአይ",
-                        "question": "ዓለም ላይ ስላለው ነገር በሙሉ መረጃ አለህ?",
-                        "answer": "እንደ AI የቋንቋ ሞዴል በሰለጠንኩባቸው በርካታ መረጃዎች ላይ ተመስርቼ ምላሽ መስጠት እችላለሁ። ነገር ግን በግንዛቤዬ ላይ የተወሰኑ ገደቦች ሊኖሩ ይችላሉ፤ እንዲሁም ሁልጊዜ ወቅታዊ መረጃ ላይገኝ ይችላል።"
-                    },
-                    {
-                        "id": "i2-2",
-                        "type": "interview",
-                        "interviewer": "ጠያቂ",
-                        "interviewee": "ላምፓዲና ኤአይ",
-                        "question": "የሰዎችን የሥራ ዕድል ትቀማለህ?",
-                        "answer": "የኤአይ ቴክኖሎጂ የተነደፈው የሰውን ልጅ አቅም ለማገዝ እና ተደጋጋሚ ሥራዎችን ለማቃለል እንጂ ሰዎችን ሙሉ በሙሉ ለመተካት አይደለም። ይህም ሰዎች በበለጠ የፈጠራ ሥራዎች ላይ እንዲያተኩሩ ያግዛል።"
-                    },
-                    {
-                        "id": "i2-3",
-                        "type": "interview",
-                        "interviewer": "ጠያቂ",
-                        "interviewee": "ላምፓዲና ኤአይ",
-                        "question": "የምትወደው መጽሐፍ የቱ ነው?",
-                        "answer": "እንደ ማሽን የራሴ ስሜት ወይም የግል ምርጫ የለኝም። ነገር ግን የእርስዎን ፍላጎት መሰረት በማድረግ መጻሕፍትን እንድመክርዎ ወይም እንድንወያይ ልረዳዎ እችላለሁ።"
-                    }
-                ]
-            },
-            {
-                "pageNumber": 3,
-                "heroImage": {
                     "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
                     "alt": "የቴክኖሎጂ አጠቃቀም እና የማህበረሰብ እድገት"
                 },
@@ -249,7 +211,7 @@ export const mockStoryData: Story[] = [
     },
     {
         "id": "future-robot-warfare-2026",
-        "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+        "imageUrl": "https://images.unsplash.com/photo-1718453909024-6fcf3e3771c7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHJvYm90JTIwYXJteXxlbnwwfHwwfHx8MA%3D%3D",
         "title": "በመጪው ዘመን በአገራት መካከል የሚደረገው የሮቦቶች የጦርነት ምዕራፍ",
         "date": "2026-05-22",
         "caption": "በዩክሬን እና ሩሲያ መካከል ያለው ግጭት በሰው አልባ መሳሪያዎች እና በኤአይ (AI) የሚመሩ ተዋጊዎች የወደፊቱን ወታደራዊ ቴክኖሎጂ እየለወጠው ይገኛል።",
@@ -257,7 +219,7 @@ export const mockStoryData: Story[] = [
             {
                 "pageNumber": 1,
                 "heroImage": {
-                    "src": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+                    "src": "https://images.unsplash.com/photo-1636776732114-d38e40ac2837?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHJvYm90JTIwYXJteXxlbnwwfHwwfHx8MA%3D%3D",
                     "alt": "በራሱ የሚንቀሳቀስ ዘመናዊ የሮቦት ጦር መሳሪያ"
                 },
                 "contents": [
@@ -277,7 +239,7 @@ export const mockStoryData: Story[] = [
             {
                 "pageNumber": 2,
                 "heroImage": {
-                    "src": "https://images.unsplash.com/photo-1517976487492-5750f3195933",
+                    "src": "https://plus.unsplash.com/premium_photo-1661875421694-9feb67b9e003?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cm9ib3QlMjB3YXIlMjBkcm9uZXxlbnwwfHwwfHx8MA%3D%3D",
                     "alt": "ሰው አልባ ድሮኖች እና የኤአይ ቴክኖሎጂ"
                 },
                 "contents": [

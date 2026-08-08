@@ -16,10 +16,23 @@ const ContentBlock: React.FC<ContentBlockProps> = ({ content }) => {
 
         case "callout":
             return (
-                <p className="bg-white px-5 py-6 rounded-lg border border-gray-200 shadow-[0_8px_20px_rgba(0,0,0,0.03)] text-gray-800 text-base md:text-lg leading-relaxed">
-                    {content.title && <strong>{content.title} </strong>}
-                    {content.text}
-                </p>
+                <div className="bg-white px-5 py-6 rounded-lg border border-gray-200 shadow-[0_8px_20px_rgba(0,0,0,0.03)] text-gray-800 text-base md:text-lg leading-relaxed">
+                    {content.title && <strong className="block mb-2">{content.title}</strong>}
+
+                    <div className="space-y-1.5">
+                        {content.text?.split('\n•').map((point, index) => {
+                            const cleanPoint = point.trim();
+                            if (!cleanPoint) return null;
+
+                            return (
+                                <div key={index} className="flex items-start gap-2">
+                                    <span className="select-none text-gray-600">•</span>
+                                    <span>{cleanPoint}</span>
+                                </div>
+                            );
+                        })}
+                    </div>
+                </div>
             );
 
         case "photo":
@@ -159,14 +172,19 @@ export const Page: React.FC<PageProps> = ({
                                     day: "numeric",
                                 })}
                             </div>
+                            {
+                                currentPageIdx === 0 ? <div>
+                                    <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A1A] leading-tight md:leading-snug tracking-tight mb-8">
+                                        {activeStory.title}
+                                    </h2>
 
-                            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A1A] leading-tight md:leading-snug tracking-tight mb-8">
-                                {activeStory.title}
-                            </h2>
+                                    <p className="text-lg md:text-xl text-gray-700 leading-relaxed font-serif italic mb-8 border-l-4 border-[#1A1A1A] pl-6">
+                                        {activeStory.caption}
+                                    </p>
+                                </div> : null
+                            }
 
-                            <p className="text-lg md:text-xl text-gray-700 leading-relaxed font-serif italic mb-8 border-l-4 border-[#1A1A1A] pl-6">
-                                {activeStory.caption}
-                            </p>
+
 
                             {/* Dynamic Content Rendering */}
                             <div className="space-y-6">
